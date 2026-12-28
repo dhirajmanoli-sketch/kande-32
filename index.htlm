@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANDE-32 Studio</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1426;
+  color: #edf2fa;
+  margin: 0;
+  line-height: 1.7;
+}
+main {
+  max-width: 760px;
+  margin: auto;
+  padding: 50px 24px;
+}
+h1 {color: #ffcc66; font-size: 36px;}
+h2 {color: #8fcaff;}
+a {color: #ffcc66;}
+footer {
+  margin-top: 40px;
+  border-top: 1px solid #40506a;
+  padding-top: 20px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>KANDE-32 Studio</h1>
+<p>Video Creation and Publishing Studio for Darsu DJ</p>
+
+<h2>About the Application</h2>
+<p>KANDE-32 Studio is a desktop application designed
+for creating, editing, scheduling and publishing
+educational and entertainment videos on the
+Darsu DJ YouTube channel.</p>
+
+<h2>Features</h2>
+<ul>
+<li>Video creation and editing</li>
+<li>Hindi narration and English captions</li>
+<li>Thumbnail generation</li>
+<li>Video quality checks</li>
+<li>Scheduled YouTube uploads</li>
+</ul>
+
+<h2>Google Account Access</h2>
+<p>KANDE-32 Studio uses Google OAuth 2.0 and
+YouTube Data API services to connect to the
+authorized YouTube channel, identify the channel
+and upload videos with their titles, descriptions
+and thumbnails.</p>
+
+<p>Access is intended for the channel owner.
+The owner can revoke access through their
+Google Account settings.</p>
+
+<h2>Privacy</h2>
+<p>Learn how the application handles account
+information and authorized data.</p>
+
+<p><a href="privacy.html">Privacy Policy</a></p>
+
+<footer>
+<p>© 2026 KANDE-32 Studio | Darsu DJ</p>
+</footer>
+</main>
+</body>
+</html>
